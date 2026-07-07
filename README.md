@@ -1,0 +1,3 @@
+TVSniffer 是一個用於電視端抓包和流量 分析的工具。目前總體進度約為35% 到40%。已完成 Web 控制台及HAR 分析模組,現正開發核心抓包引擎。 所使用的技術包括 Kotlin、Jetpack Compose 以及VPNService 等。
+
+TVSniffer is a tool designed for packet capture and traffic analysis on TV platforms. Currently, the overall development progress is between 35% and 40%. We have completed the Web Dashboard and HAR analysis module, and we are now working on the core packet capture engine. The project utilizes technologies including Kotlin, Jetpack Compose, and VPNService.
