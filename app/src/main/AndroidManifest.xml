@@ -3,7 +3,9 @@
     <uses-permission android:name="android.permission.INTERNET" />
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
     <uses-feature android:name="android.software.leanback" android:required="false" />
-    <application android:name=".TVSnifferApp" android:label="TVSniffer" android:theme="@android:style/Theme.Material.NoActionBar">
+    <application android:name=".TVSnifferApp" android:label="TVSniffer"
+        android:icon="@mipmap/ic_launcher" android:roundIcon="@mipmap/ic_launcher_round"
+        android:banner="@drawable/tv_banner" android:theme="@style/Theme.TVSniffer">
         <activity android:name=".MainActivity" android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

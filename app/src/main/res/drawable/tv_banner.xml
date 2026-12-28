@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android TV home-screen banner (320x180): TV set with "TV" letterforms on screen. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="320dp"
+    android:height="180dp"
+    android:viewportWidth="320"
+    android:viewportHeight="180">
+
+    <path
+        android:pathData="M0,0 L320,0 L320,180 L0,180 Z"
+        android:fillColor="#0B1020" />
+    <!-- ambient ripples, right side -->
+    <path
+        android:pathData="M215,155 A100,100 0 0,1 355,155"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.35" />
+    <path
+        android:pathData="M238,155 A72,72 0 0,1 332,155"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="3"
+        android:strokeAlpha="0.45" />
+    <path
+        android:pathData="M285,155 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#F0ABFC"
+        android:fillAlpha="0.9" />
+
+    <!-- antennas -->
+    <path
+        android:pathData="M92,62 L62,30"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M92,62 L122,30"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M62,30 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#22D3EE" />
+    <path
+        android:pathData="M122,30 m-5,0 a5,5 0 1,0 10,0 a5,5 0 1,0 -10,0"
+        android:fillColor="#22D3EE" />
+
+    <!-- TV body -->
+    <path
+        android:pathData="M48,62 L136,62 Q146,62 146,72 L146,126 Q146,136 136,136 L48,136 Q38,136 38,126 L38,72 Q38,62 48,62 Z"
+        android:fillColor="#111A33"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="5" />
+    <!-- letter T -->
+    <path
+        android:pathData="M56,82 L88,82 L88,91 L76.5,91 L76.5,118 L67.5,118 L67.5,91 L56,91 Z"
+        android:fillColor="#22D3EE" />
+    <!-- letter V -->
+    <path
+        android:pathData="M94,82 L103.5,82 L112,106 L120.5,82 L130,82 L117.5,118 L106.5,118 Z"
+        android:fillColor="#A78BFA" />
+
+    <!-- stand -->
+    <path
+        android:pathData="M92,136 L92,148"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="5"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M66,154 L118,154"
+        android:strokeColor="#8B5CF6"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+</vector>

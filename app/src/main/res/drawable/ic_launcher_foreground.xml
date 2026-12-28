@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  TVSniffer icon: a retro TV set (rabbit-ear antennas, rounded screen, stand)
+  with bold "TV" letterforms glowing on the screen and a sniffing dot below.
+  Drawn on the 108dp adaptive-icon canvas; artwork stays inside the safe zone.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <group
+        android:scaleX="0.88"
+        android:scaleY="0.88"
+        android:pivotX="54"
+        android:pivotY="54">
+        <!-- rabbit-ear antennas -->
+        <path
+            android:pathData="M54,36 L38,20"
+            android:strokeColor="#8B5CF6"
+            android:strokeWidth="4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M54,36 L70,20"
+            android:strokeColor="#8B5CF6"
+            android:strokeWidth="4"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M38,20 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+            android:fillColor="#22D3EE" />
+        <path
+            android:pathData="M70,20 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0"
+            android:fillColor="#22D3EE" />
+
+        <!-- TV body / screen -->
+        <path
+            android:pathData="M33,36 L75,36 Q81,36 81,42 L81,68 Q81,74 75,74 L33,74 Q27,74 27,68 L27,42 Q27,36 33,36 Z"
+            android:fillColor="#111A33"
+            android:strokeColor="#22D3EE"
+            android:strokeWidth="3.5" />
+
+        <!-- letter T -->
+        <path
+            android:pathData="M37,45 L51,45 L51,49.5 L46.2,49.5 L46.2,63 L41.8,63 L41.8,49.5 L37,49.5 Z"
+            android:fillColor="#22D3EE" />
+        <!-- letter V -->
+        <path
+            android:pathData="M53,45 L57.6,45 L62,57.2 L66.4,45 L71,45 L64.7,63 L59.3,63 Z"
+            android:fillColor="#A78BFA" />
+        <!-- sniffing dot under the wordmark -->
+        <path
+            android:pathData="M54,68 m-2.1,0 a2.1,2.1 0 1,0 4.2,0 a2.1,2.1 0 1,0 -4.2,0"
+            android:fillColor="#F0ABFC" />
+
+        <!-- stand -->
+        <path
+            android:pathData="M54,74 L54,80"
+            android:strokeColor="#22D3EE"
+            android:strokeWidth="3.5"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M42,84 L66,84"
+            android:strokeColor="#8B5CF6"
+            android:strokeWidth="4"
+            android:strokeLineCap="round" />
+    </group>
+</vector>
