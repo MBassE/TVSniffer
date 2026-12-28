@@ -8,5 +8,9 @@ object CaptureStore {
     private val _sessions = MutableStateFlow<List<SessionEntity>>(emptyList()); val sessions: StateFlow<List<SessionEntity>> = _sessions
     fun setRunning(v: Boolean) { _running.value = v }
     fun add(s: SessionEntity) { _sessions.value = (listOf(s) + _sessions.value).take(500) }
+    /** Merge imported (e.g. HAR) rows, newest first. */
+    fun addAll(rows: List<SessionEntity>) {
+        _sessions.value = (rows + _sessions.value).sortedByDescending { it.timestamp }.take(500)
+    }
     fun clear() { _sessions.value = emptyList() }
 }

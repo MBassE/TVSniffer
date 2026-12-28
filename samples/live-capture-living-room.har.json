@@ -1,0 +1,1404 @@
+{
+  "log": {
+    "version": "1.2",
+    "creator": {
+      "name": "TVSniff",
+      "version": "1.0"
+    },
+    "pages": [
+      {
+        "startedDateTime": "2026-07-07T03:47:44.294Z",
+        "id": "s-live",
+        "title": "Live capture · Living room",
+        "pageTimings": {
+          "onContentLoad": -1,
+          "onLoad": -1
+        }
+      }
+    ],
+    "entries": [
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:48:04.294Z",
+        "time": 184,
+        "request": {
+          "method": "GET",
+          "url": "https://api.iptv.example/v3/channels?region=cn&hd=1",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "api.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "api.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "region",
+              "value": "cn"
+            },
+            {
+              "name": "hd",
+              "value": "1"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "472"
+            }
+          ],
+          "content": {
+            "size": 472,
+            "mimeType": "application/json",
+            "text": "{\n  \"channels\": [\n    {\n      \"id\": 101,\n      \"name\": \"CCTV-1\",\n      \"url\": \"https://cdn.iptv.example/stream/101.m3u8\",\n      \"drm\": \"widevine\"\n    },\n    {\n      \"id\": 205,\n      \"name\": \"HBO Max\",\n      \"url\": \"https://cdn.iptv.example/stream/205.m3u8\",\n      \"drm\": \"widevine\"\n    },\n    {\n      \"id\": 320,\n      \"name\": \"Discovery HD\",\n      \"url\": \"https://cdn.iptv.example/stream/320.m3u8\",\n      \"drm\": null\n    }\n  ],\n  \"updated_at\": \"2026-07-07T03:51:44.294Z\"\n}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 472
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 84,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.61",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:48:14.294Z",
+        "time": 96,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.iptv.example/stream/205.m3u8",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "cdn.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "cdn.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/vnd.apple.mpegurl"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "160"
+            }
+          ],
+          "content": {
+            "size": 160,
+            "mimeType": "application/vnd.apple.mpegurl",
+            "text": "#EXTM3U\n#EXT-X-VERSION:6\n#EXT-X-TARGETDURATION:6\n#EXT-X-MEDIA-SEQUENCE:34125\n#EXTINF:6.000,\nseg-34125.ts\n#EXTINF:6.000,\nseg-34126.ts\n#EXTINF:6.000,\nseg-34127.ts"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 160
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -4,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.173",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:48:19.294Z",
+        "time": 320,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.iptv.example/stream/seg-34125.ts",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "cdn.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "cdn.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "video/mp2t"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "14"
+            }
+          ],
+          "content": {
+            "size": 14,
+            "mimeType": "video/mp2t",
+            "text": "<binary 1.4MB>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 14
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 220,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.152",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:48:34.294Z",
+        "time": 78,
+        "request": {
+          "method": "POST",
+          "url": "https://telemetry.example.com/v1/beacon",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "telemetry.example.com",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "telemetry.example.com"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Android TV Box/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\n  \"device_id\": \"aftb-9f2e-1a\",\n  \"event\": \"heartbeat\"\n}"
+          },
+          "headersSize": 420,
+          "bodySize": 128
+        },
+        "response": {
+          "status": 204,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "text/plain"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "0"
+            }
+          ],
+          "content": {
+            "size": 0,
+            "mimeType": "text/plain",
+            "text": ""
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 0
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -22,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.194",
+        "_device": "Android TV Box"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:48:46.294Z",
+        "time": 210,
+        "request": {
+          "method": "GET",
+          "url": "https://ads.example.net/vast?pid=tv-42&ua=aftb",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "ads.example.net",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "ads.example.net"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Android TV Box/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "pid",
+              "value": "tv-42"
+            },
+            {
+              "name": "ua",
+              "value": "aftb"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/xml"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "30"
+            }
+          ],
+          "content": {
+            "size": 30,
+            "mimeType": "application/xml",
+            "text": "<VAST version=\"4.0\">...</VAST>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 30
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 110,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.80",
+        "_device": "Android TV Box"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:49:04.294Z",
+        "time": 62,
+        "request": {
+          "method": "GET",
+          "url": "https://images.cdn.example/poster/hbo/205.jpg?w=640",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "images.cdn.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "images.cdn.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Fire TV Stick/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "w",
+              "value": "640"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "image/jpeg"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "13"
+            }
+          ],
+          "content": {
+            "size": 13,
+            "mimeType": "image/jpeg",
+            "text": "<binary 42KB>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 13
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -38,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.18",
+        "_device": "Fire TV Stick"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:49:22.294Z",
+        "time": 122,
+        "request": {
+          "method": "GET",
+          "url": "https://api.iptv.example/v3/epg?channel=205&day=today",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "api.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "api.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Fire TV Stick/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "channel",
+              "value": "205"
+            },
+            {
+              "name": "day",
+              "value": "today"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "83"
+            }
+          ],
+          "content": {
+            "size": 83,
+            "mimeType": "application/json",
+            "text": "{\n  \"epg\": [\n    {\n      \"start\": \"20:00\",\n      \"title\": \"Movie Night\"\n    }\n  ]\n}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 83
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 22,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.224",
+        "_device": "Fire TV Stick"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:49:36.294Z",
+        "time": 88,
+        "request": {
+          "method": "POST",
+          "url": "https://auth.example.com/oauth/token",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "auth.example.com",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "auth.example.com"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Fire TV Stick/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\n  \"device_id\": \"aftb-9f2e-1a\",\n  \"event\": \"heartbeat\"\n}"
+          },
+          "headersSize": 420,
+          "bodySize": 128
+        },
+        "response": {
+          "status": 401,
+          "statusText": "Client Error",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "70"
+            }
+          ],
+          "content": {
+            "size": 70,
+            "mimeType": "application/json",
+            "text": "{\n  \"error\": \"invalid_token\",\n  \"error_description\": \"Token expired\"\n}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 70
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -12,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.131",
+        "_device": "Fire TV Stick"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:49:54.294Z",
+        "time": 44,
+        "request": {
+          "method": "GET",
+          "url": "https://update.tv.example/firmware/manifest.json",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "update.tv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "update.tv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 304,
+          "statusText": "Redirect",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "0"
+            }
+          ],
+          "content": {
+            "size": 0,
+            "mimeType": "application/json",
+            "text": ""
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 0
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -56,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.47",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:50:12.294Z",
+        "time": 156,
+        "request": {
+          "method": "PUT",
+          "url": "https://api.iptv.example/v3/user/preferences",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "api.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "api.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "postData": {
+            "mimeType": "application/json",
+            "text": "{\n  \"device_id\": \"aftb-9f2e-1a\",\n  \"event\": \"heartbeat\"\n}"
+          },
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "11"
+            }
+          ],
+          "content": {
+            "size": 11,
+            "mimeType": "application/json",
+            "text": "{\"ok\":true}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 11
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 56,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.137",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:50:30.294Z",
+        "time": 24,
+        "request": {
+          "method": "GET",
+          "url": "https://dns.example.net/resolve?name=cdn.iptv.example",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "dns.example.net",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "dns.example.net"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Set-Top Box A9/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "name",
+              "value": "cdn.iptv.example"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/dns-json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "130"
+            }
+          ],
+          "content": {
+            "size": 130,
+            "mimeType": "application/dns-json",
+            "text": "{\n  \"Answer\": [\n    {\n      \"name\": \"cdn.iptv.example\",\n      \"type\": 1,\n      \"TTL\": 60,\n      \"data\": \"104.18.32.15\"\n    }\n  ]\n}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 130
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -76,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.133",
+        "_device": "Set-Top Box A9"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:50:49.294Z",
+        "time": 402,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.iptv.example/stream/205.m3u8",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "cdn.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "cdn.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Set-Top Box A9/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 500,
+          "statusText": "Server Error",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "text/html"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "47"
+            }
+          ],
+          "content": {
+            "size": 47,
+            "mimeType": "text/html",
+            "text": "<html><body>Internal Server Error</body></html>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 47
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 302,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.245",
+        "_device": "Set-Top Box A9"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:51:06.294Z",
+        "time": 66,
+        "request": {
+          "method": "DELETE",
+          "url": "https://api.iptv.example/v3/user/session/abc",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "api.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "api.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Set-Top Box A9/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "application/json"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "16"
+            }
+          ],
+          "content": {
+            "size": 16,
+            "mimeType": "application/json",
+            "text": "{\"deleted\":true}"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 16
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -34,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.229",
+        "_device": "Set-Top Box A9"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:51:22.294Z",
+        "time": 34,
+        "request": {
+          "method": "GET",
+          "url": "https://analytics.example.com/collect?ec=video&ea=play&el=205",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "analytics.example.com",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "analytics.example.com"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [
+            {
+              "name": "ec",
+              "value": "video"
+            },
+            {
+              "name": "ea",
+              "value": "play"
+            },
+            {
+              "name": "el",
+              "value": "205"
+            }
+          ],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "image/gif"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "7"
+            }
+          ],
+          "content": {
+            "size": 7,
+            "mimeType": "image/gif",
+            "text": "<pixel>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 7
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": -66,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.87",
+        "_device": "Xiaomi TV"
+      },
+      {
+        "pageref": "s-live",
+        "startedDateTime": "2026-07-07T03:51:36.294Z",
+        "time": 288,
+        "request": {
+          "method": "GET",
+          "url": "https://cdn.iptv.example/stream/seg-34126.ts",
+          "httpVersion": "HTTP/2",
+          "cookies": [
+            {
+              "name": "session",
+              "value": "eyJhbGciOi...",
+              "domain": "cdn.iptv.example",
+              "path": "/",
+              "httpOnly": true,
+              "secure": true
+            }
+          ],
+          "headers": [
+            {
+              "name": "Host",
+              "value": "cdn.iptv.example"
+            },
+            {
+              "name": "User-Agent",
+              "value": "Xiaomi TV/1.0 (Linux; Android 11) TVWebView/94.0"
+            },
+            {
+              "name": "Accept",
+              "value": "*/*"
+            },
+            {
+              "name": "Accept-Language",
+              "value": "zh-CN,en-US;q=0.8"
+            },
+            {
+              "name": "X-Device-Id",
+              "value": "aftb-9f2e-1a"
+            }
+          ],
+          "queryString": [],
+          "headersSize": 420,
+          "bodySize": 0
+        },
+        "response": {
+          "status": 200,
+          "statusText": "OK",
+          "httpVersion": "HTTP/2",
+          "cookies": [],
+          "headers": [
+            {
+              "name": "Content-Type",
+              "value": "video/mp2t"
+            },
+            {
+              "name": "Server",
+              "value": "cloudflare"
+            },
+            {
+              "name": "Cache-Control",
+              "value": "public, max-age=300"
+            },
+            {
+              "name": "Content-Length",
+              "value": "14"
+            }
+          ],
+          "content": {
+            "size": 14,
+            "mimeType": "video/mp2t",
+            "text": "<binary 1.5MB>"
+          },
+          "redirectURL": "",
+          "headersSize": 260,
+          "bodySize": 14
+        },
+        "cache": {},
+        "timings": {
+          "dns": 8,
+          "connect": 22,
+          "ssl": 40,
+          "send": 2,
+          "wait": 188,
+          "receive": 28
+        },
+        "serverIPAddress": "104.18.32.210",
+        "_device": "Xiaomi TV"
+      }
+    ]
+  }
+}
