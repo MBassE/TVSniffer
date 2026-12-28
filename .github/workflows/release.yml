@@ -1,0 +1,74 @@
+name: Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Release version tag
+        required: true
+        default: v1.1
+      run_id:
+        description: Android CI run ID that produced app-debug-apk
+        required: true
+        default: '52380170842'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download APK artifact from Android CI
+        uses: actions/download-artifact@v4
+        with:
+          name: app-debug-apk
+          run-id: ${{ inputs.run_id }}
+          github-token: ${{ github.token }}
+          path: artifact
+
+      - name: Publish GitHub Release with APK
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          VERSION: ${{ inputs.version }}
+        run: |
+          set -euo pipefail
+          APK="$(find artifact -name '*.apk' | head -n 1)"
+          test -n "$APK"
+          cp "$APK" "TVSniffer-${VERSION}.apk"
+          cat > notes.md <<'EOF'
+          ## TVSniffer v1.1
+
+          电视端抓包与流量分析工具的正式发行版。本版 APK 由 GitHub Actions 的 Android CI（JDK 17 + Gradle 8.7）成功编译。
+
+          ## 下载安装
+
+          下载本页附件 APK，传到 Android TV / 电视盒子 / 安卓手机上安装（首次安装可能需要允许未知来源）。打开 TVSniffer 后点「开始」，在系统弹窗中同意 VPN 授权即可记录。
+
+          ## 功能
+
+          - VPN 抓包（DNS 安全模式）：通过 VpnService 建立 TUN，默认只记录 DNS 域名并转发应答，不影响电视正常播放
+          - 流量元数据记录：域名 / IP / 端口 / 字节数 / 时间，存入 Room 数据库，界面实时列表
+          - HAR 导入 / 导出：导入 HAR 1.2 文件为会话记录；导出当前会话为最小合法 HAR（仅元数据）
+          - 筛选与统计：按域名 / IP 子串筛选，显示总条数、总流量与域名流量排行（前 5）
+          - 电视界面：Jetpack Compose + Leanback 入口，开始 / 停止 / 清空、导入 / 导出 HAR
+          - Web 控制台（伴随服务）：server/ 下的 Go 最小控制台
+
+          ## 重要限制
+
+          - 仍是早期 MVP，目前提供的是 debug APK，适合自用和测试，尚未上架应用商店
+          - HTTPS 只能看元数据（域名、IP、端口、流量、时间），看不到明文请求/响应内容
+          - 默认 DNS 安全模式（CAPTURE_ALL=false）：只有 DNS 流量进 TUN 并转发应答，其他流量不受影响
+          - CAPTURE_ALL=true 时 TCP 转发/NAT 尚未实现，TCP 应用会卡住，补完前不要在常用电视上开启
+          - IPv6 未解析；TLS SNI、HTTP Host 未实现；HAR 导入/导出只保留元数据，不保存 headers/cookies/正文
+          - 安卓端尚未实现向 server 上报会话；Web 控制台目前独立运行
+          - 所有记录只存在设备本地，不会上传到任何服务器
+          EOF
+          if gh release view "$VERSION" >/dev/null 2>&1; then
+            gh release upload "$VERSION" "TVSniffer-${VERSION}.apk" --clobber
+            gh release edit "$VERSION" --title "TVSniffer ${VERSION}" --notes-file notes.md --draft=false --prerelease=false
+          else
+            gh release create "$VERSION" "TVSniffer-${VERSION}.apk" --title "TVSniffer ${VERSION}" --notes-file notes.md --target main
+          fi
