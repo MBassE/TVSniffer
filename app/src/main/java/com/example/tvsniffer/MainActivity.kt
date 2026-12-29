@@ -293,11 +293,11 @@ private fun TvButton(
         modifier
             .graphicsLayer { scaleX = scale; scaleY = scale }
             .clip(shape)
-            .background(
+            .then(
                 when {
-                    !enabled -> InkSoft.copy(alpha = 0.5f)
-                    primary -> BrandGradient
-                    else -> InkSoft
+                    !enabled -> Modifier.background(InkSoft.copy(alpha = 0.5f))
+                    primary -> Modifier.background(BrandGradient)
+                    else -> Modifier.background(InkSoft)
                 }
             )
             .border(
